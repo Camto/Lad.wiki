@@ -1,11 +1,6 @@
-Twitch API:
+YouTube API:
+* https://developers.google.com/youtube/v3/code_samples/
 
-* https://dev.twitch.tv/docs
-* https://pypi.org/project/twitch-python/
-
-Lazy options for YouTube searching:
-
-* https://pypi.org/project/python-youtube/
 
 Google APIs:
 * https://console.developers.google.com/apis/library
