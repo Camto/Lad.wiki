@@ -7,3 +7,4 @@ YouTube API:
 
 Zamzar API:
 * https://developers.zamzar.com/docs
+* https://github.com/cxr00/Grabulous/blob/master/art%20scraper.py
