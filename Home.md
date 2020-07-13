@@ -1,1 +1,1 @@
-Welcome to the Lad wiki!
+https://discord.com/api/oauth2/authorize?client_id=709644595104972890&permissions=8&scope=bot
