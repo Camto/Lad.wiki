@@ -1,1 +1,1 @@
-https://discord.com/api/oauth2/authorize?client_id=709644595104972890&permissions=8&scope=bot
+[Add the bot to your server!](https://discord.com/api/oauth2/authorize?client_id=709644595104972890&permissions=8&scope=bot)
